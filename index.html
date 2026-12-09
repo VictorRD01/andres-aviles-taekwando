@@ -1,21 +1,185 @@
 <!doctype html>
-<html lang="es">
+<html lang="es-MX">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Andrés Avilés | Taekwondo</title>
-  <style>
-    * { box-sizing: border-box; }
-    body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 2rem; background: #101318; color: #f7f4ed; font: 1rem/1.6 system-ui, sans-serif; }
-    main { width: min(100%, 48rem); border-top: .35rem solid #ef7060; padding-block: 2rem; }
-    h1 { margin: 0; font-size: clamp(2.5rem, 9vw, 6rem); line-height: 1.05; }
-    p { color: #d0d5dd; }
-  </style>
+  <meta name="description" content="Clases de taekwondo desde los 7 años y para adultos, y psicología deportiva con Andrés Avilés.">
+  <title>Andrés Avilés | Taekwondo y psicología deportiva</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&amp;family=DM+Sans:wght@400;450;500;600;650;700&amp;display=swap">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./interactions.js" defer></script>
 </head>
 <body>
+<div class="site" id="inicio">
+  <div class="announcement">
+    <span>TAEKWONDO DESDE LOS 7 AÑOS Y PARA ADULTOS</span>
+    <a href="#inscripciones">Inscripción + primer mes + uniforme por $500 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a>
+  </div>
+  <header>
+    <a href="#inicio" class="brand" aria-label="Avilés Taekwondo, inicio"><img class="brand-logo" alt="" src="./aviles-logo.jpg"><span>AVILÉS <b>TAEKWONDO</b><small>CENTRO DE TALENTOS</small></span></a>
+    <nav class="nav" id="navigation" aria-label="Navegación principal">
+      <a href="#nosotros">Sobre mí</a>
+      <a href="#formacion">Las clases</a>
+      <a href="#logros">Mis alumnos</a>
+      <a href="#bienestar">Psicología deportiva</a>
+    </nav>
+    <button class="menu-toggle" type="button" aria-controls="navigation" aria-label="Abrir navegación" aria-expanded="false">Menú</button>
+  </header>
   <main>
-    <h1>Andrés Avilés Taekwondo</h1>
-    <p>Sitio web en preparación.</p>
+    <section class="hero">
+      <div class="hero-photo"><img alt="Andrés Avilés, profesor de taekwondo y psicólogo deportivo" src="./profesor.jpg" fetchpriority="high"></div>
+      <div class="hero-content">
+        <div class="eyebrow"><span class="live-dot"></span> TAEKWONDO Y PSICOLOGÍA DEPORTIVA</div>
+        <h1>SOY ANDRÉS AVILÉS.<br><span>ENTRENA TU CUERPO.<br>Y TU MENTE.</span></h1>
+        <p>Soy profesor de taekwondo y psicólogo deportivo. Conozco lo que se vive dentro y fuera del área de combate: aprender la técnica es una parte; manejar los nervios y mantener la concentración también se entrena. Doy clases desde los 7 años y para adultos.</p>
+        <div class="hero-actions">
+          <a class="button" href="#inscripciones">Conoce la promoción <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a>
+          <a class="text-link" href="#nosotros">Te cuento de mí <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a>
+        </div>
+        <div class="hero-bottom">
+          <div class="circle-icon" aria-hidden="true">✓</div>
+          <p>Soy cinta negra 2.º Dan y maestro avalado por la<br><strong>Federación Mexicana de Taekwondo</strong>.</p>
+        </div>
+      </div>
+      <div class="photo-note"><span>ANDRÉS AVILÉS<br><b>PROFESOR Y PSICÓLOGO DEPORTIVO</b></span><span class="note-cross">+</span></div>
+      <div class="hero-number">AVILÉS TAEKWONDO · CENTRO DE TALENTOS</div>
+    </section>
+    <div class="values-strip"><span>DISCIPLINA</span><i>✦</i><span>CONSTANCIA</span><i>✦</i><span>RESPETO</span><i>✦</i><span>ALTO RENDIMIENTO</span><i>✦</i><span>AVILÉS TAEKWONDO</span><i>✦</i></div>
+    <section id="nosotros" class="section about">
+      <div class="about-visual">
+        <img alt="Andrés acompañando a un alumno durante un evento de taekwondo" loading="lazy" src="./andres-ensenando.jpg">
+        <div class="image-caption">LO QUE MÁS DISFRUTO: VERLOS APRENDER. <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"></path></svg></div>
+        <div class="dan-badge" aria-label="Cinta negra, segundo Dan"><span>CINTA NEGRA</span><strong>2do Dan</strong><span>GRADO MARCIAL</span></div>
+      </div>
+      <div class="about-copy">
+        <div class="eyebrow dark">UN POCO SOBRE MÍ</div>
+        <h2>DEPORTISTA, PROFESOR<br><span>Y PSICÓLOGO<br>DEPORTIVO.</span></h2>
+        <p>Mi experiencia como deportista, entrenador y psicólogo deportivo me permite comprender lo que pasa cuando entrenas y cuando compites. Trabajo la técnica contigo, sin dejar de lado cómo enfrentas un error, la presión de un torneo o el miedo a intentarlo.</p>
+        <p>Dirijo Avilés Taekwondo, que forma parte de la asociación Centro de Talentos. Aquí nos tomamos en serio el entrenamiento, sin olvidar el respeto, el compañerismo y el gusto por practicar.</p>
+        <div class="credentials">
+          <div><span class="credential-icon">↗</span><span><strong>Avalado por la FMTKD</strong><small>Federación Mexicana de Taekwondo</small></span></div>
+          <div><span class="credential-icon">◎</span><span><strong>También sigo preparándome</strong><small>Llevo 3 años capacitándome anualmente con COCET</small></span></div>
+        </div>
+        <a href="#bienestar" class="text-link dark-link">Conoce mi trabajo en psicología deportiva <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a>
+      </div>
+    </section>
+    <section id="formacion" class="section formation">
+      <div class="section-top">
+        <div><div class="eyebrow dark">ASÍ SON LAS CLASES</div><h2>DESDE LO BÁSICO<br><span>HASTA LA COMPETENCIA.</span></h2></div>
+        <p>Doy clases a niñas y niños desde los 7 años, jóvenes y adultos.<br> Puedes empezar desde cero o retomar tu entrenamiento.</p>
+      </div>
+      <div class="training-grid">
+        <article class="training-card">
+          <div class="card-top"><span>01</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"></path></svg></div>
+          <h3>SI VAS EMPEZANDO</h3><p>Te enseño las posiciones, los movimientos y las reglas básicas. Vamos con calma para que te familiarices con el entrenamiento.</p><span class="tag">DESDE LOS 7 AÑOS</span>
+        </article>
+        <article class="training-card">
+          <div class="card-top"><span>02</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"></path></svg></div>
+          <h3>TAMBIÉN PARA ADULTOS</h3><p>Si quieres empezar o volver al taekwondo, trabajamos desde tu nivel. Practicamos técnica y condición física, con atención a la concentración y a cómo te sientes al entrenar.</p><span class="tag">PRINCIPIANTES Y CON EXPERIENCIA</span>
+        </article>
+        <article class="training-card">
+          <div class="card-top"><span>03</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"></path></svg></div>
+          <h3>SI QUIERES COMPETIR</h3><p>Te acompaño en la preparación para torneos. Entrenamos la parte física y técnica, y también cómo manejar los nervios al competir.</p><span class="tag">ENFOQUE COMPETITIVO</span>
+        </article>
+      </div>
+      <div class="schedule"><span class="schedule-symbol">◷</span><strong>Busquemos un horario para ti.</strong><span>Clases de lunes a sábado</span><a href="https://wa.me/526122008587" target="_blank" rel="noreferrer">Pregúntame por los horarios <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a></div>
+    </section>
+    <section id="logros" class="achievements section">
+      <div class="section-top">
+        <div><div class="eyebrow">MIS ALUMNOS</div><h2>ME DA MUCHO GUSTO<br><span>VERLOS LLEGAR HASTA AQUÍ.</span></h2></div>
+        <p>Estos son algunos resultados de Isabel y Derek.<br> Detrás de cada uno hay muchas horas de entrenamiento.</p>
+      </div>
+      <div class="athletes athletes-balanced">
+        <article class="athlete featured-athlete">
+          <div class="athlete-image"><img alt="Isabel Avilés con su profesor en un evento de taekwondo" loading="lazy" src="./equipo.jpg"></div>
+          <div class="athlete-info">
+            <div class="athlete-heading"><h3>ISABEL AVILÉS</h3><span>ATLETA AVILÉS</span></div>
+            <ul>
+              <li><b>BRONCE</b><span>Abierto de la Frontera 2026 · Ranking G1</span></li>
+              <li><b>3.er LUGAR</b><span>Regional CONADE 2026</span></li>
+              <li><b>16.º LUGAR</b><span>Nacional CONADE 2025</span></li>
+              <li><b>PARTICIPACIÓN</b><span>Ranking G3 · Puebla</span></li>
+            </ul>
+          </div>
+        </article>
+        <article class="athlete featured-athlete">
+          <div class="athlete-image athlete-photo-pair">
+            <img alt="Derek Castro con su uniforme y equipo de taekwondo" loading="lazy" src="./derek-entrenamiento.jpg">
+            <img alt="Derek Castro con su medalla en el primer lugar del podio" loading="lazy" src="./derek-podio.jpeg">
+          </div>
+          <div class="athlete-info">
+            <div class="athlete-heading"><h3>DEREK CASTRO</h3><span>ATLETA AVILÉS</span></div>
+            <ul>
+              <li><b>ORO</b><span>Torneo Estatal de Asociación BCS 2026</span></li>
+              <li><b>PLATA</b><span>Torneo Avilés Taekwondo 2025</span></li>
+              <li><b>PLATA</b><span>Torneo Estatal de Asociación BCS 2025</span></li>
+              <li><b>ORO EN FORMAS</b><span>Abierto del Bajío 2024</span></li>
+              <li><b>BRONCE EN COMBATE</b><span>Abierto del Bajío 2024</span></li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section id="bienestar" class="wellbeing section">
+      <div class="mind-art"><img alt="Andrés Avilés · Psicólogo deportivo · Mente fuerte, disciplina y rendimiento" loading="lazy" src="./andres-psicologo.jpg"></div>
+      <div>
+        <div class="eyebrow dark">MI TRABAJO COMO PSICÓLOGO DEPORTIVO</div>
+        <h2>ENTRENA TU MENTE<br><span>COMO ENTRENAS<br>TU CUERPO.</span></h2>
+        <p>Además de las clases, cuento con el servicio de psicología deportiva, donde podemos trabajar juntos para que logres un mejor rendimiento al entrenar o competir.</p>
+        <p>Te propongo un proceso de 5 sesiones para deportistas recreativos, competidores, atletas de alto rendimiento y padres de deportistas.</p>
+        <div class="wellbeing-tags"><span>Evaluación integral</span><span>Objetivos personalizados</span><span>Sesiones en línea</span><span>Observación de entrenamiento (según disponibilidad)</span><span>Estrategias para entrenamiento y competencia</span><span>Seguimiento continuo entre sesiones</span></div>
+        <a class="text-link dark-link" href="https://wa.me/526122008587?text=Hola%20Andr%C3%A9s%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20psicoterapia%20deportiva." target="_blank" rel="noreferrer">Pregúntame por las sesiones <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"></path></svg></a>
+      </div>
+    </section>
+    <section id="inscripciones" class="enrollment section">
+      <div>
+        <div class="eyebrow">INSCRIPCIONES</div>
+        <h2>¿TE ANIMAS<br><span>A ENTRENAR CONMIGO?</span></h2>
+        <p>Empieza con inscripción, primer mes de clases y uniforme por $500.<br> ¿Vienes con hermanos o amigos? Pregúntame por las promociones disponibles y sus condiciones.</p>
+        <div class="enrollment-details"><span>✓ Desde los 7 años y adultos</span><span>✓ Lunes a sábado</span><span>✓ Sin experiencia previa</span></div>
+      </div>
+      <div class="price-card">
+        <div class="price-title">TU PAQUETE DE INICIO <span>INSCRIPCIONES ABIERTAS</span></div>
+        <div class="price"><sup>$</sup>500<span>MXN</span></div>
+        <p>Inscripción + primer mes + uniforme</p>
+        <div class="price-divider"></div>
+        <div class="monthly"><span>A partir del segundo mes</span><strong>$450 <small>MXN / mes</small></strong></div>
+        <a class="button" href="https://wa.me/526122008587?text=Hola%2C%20quiero%20informaci%C3%B3n%20para%20inscribirme%20a%20Avil%C3%A9s%20Taekwondo%20con%20la%20promoci%C3%B3n%20de%20%24500." target="_blank" rel="noreferrer">Me interesa inscribirme <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"></path></svg></a>
+        <small class="price-note">Pregunta también por promociones al venir con hermanos o amigos. Sujetas a disponibilidad y condiciones.</small>
+      </div>
+    </section>
+    <section class="faq section">
+      <div>
+        <div class="eyebrow dark">LO QUE MÁS ME PREGUNTAN</div><h2>¿TE QUEDÓ<br><span>ALGUNA DUDA?</span></h2>
+        <a class="text-link dark-link" href="#inscripciones">Consulta la promoción de inicio <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg></a>
+        <div class="qr-preview">
+          <div class="qr-image"><img width="128" height="128" src="./qr-muestra.svg" alt="QR de muestra, todavía no está activo"></div>
+          <div class="qr-copy"><strong>Aquí irá el código QR</strong><p>Por ahora es una muestra; todavía no está activo.</p></div>
+        </div>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item expanded"><button type="button" aria-expanded="true" aria-controls="answer-0">¿Necesito experiencia para empezar?<span aria-hidden="true">−</span></button><p id="answer-0">No necesitas experiencia. Yo te enseño desde lo básico y vamos avanzando a tu ritmo. Lo importante es que tengas ganas de aprender.</p></div>
+        <div class="faq-item"><button type="button" aria-expanded="false" aria-controls="answer-1">¿A partir de qué edad puedo inscribirme?<span aria-hidden="true">+</span></button><p id="answer-1" hidden>Doy clases a niñas y niños desde los 7 años, jóvenes y adultos. Puedes empezar sin experiencia o retomar si ya has entrenado. Escríbeme para conocer los grupos disponibles.</p></div>
+        <div class="faq-item"><button type="button" aria-expanded="false" aria-controls="answer-2">¿Qué incluye la promoción de $500?<span aria-hidden="true">+</span></button><p id="answer-2" hidden>Con $500 cubres la inscripción, tu primer mes y el uniforme. A partir del segundo mes, la mensualidad es de $450. Escríbeme para revisar disponibilidad y los detalles de la promoción.</p></div>
+        <div class="faq-item"><button type="button" aria-expanded="false" aria-controls="answer-3">¿Hay promociones para hermanos o amigos?<span aria-hidden="true">+</span></button><p id="answer-3" hidden>Suelo tener otras promociones si vienes con hermanos o amigos. Pregúntame cuáles están disponibles y qué condiciones aplican antes de inscribirte.</p></div>
+        <div class="faq-item"><button type="button" aria-expanded="false" aria-controls="answer-4">¿Cuáles son los horarios de entrenamiento?<span aria-hidden="true">+</span></button><p id="answer-4" hidden>Doy clases de lunes a sábado. Mándame mensaje y buscamos el horario que te quede mejor entre los grupos disponibles.</p></div>
+      </div>
+    </section>
+    <section class="closing"><span>AQUÍ HAY UN LUGAR PARA TI.</span><a href="https://wa.me/526122008587" target="_blank" rel="noreferrer">TE ESPERO EN CLASE. <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"></path></svg></a></section>
   </main>
+  <a class="button whatsapp-fixed" href="https://wa.me/526122008587" target="_blank" rel="noreferrer" aria-label="Escríbeme por WhatsApp al 612 200 8587">WhatsApp · Escríbeme <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"></path></svg></a>
+  <footer>
+    <div class="footer-top">
+      <a href="#inicio" class="brand"><img class="brand-logo" alt="" src="./aviles-logo.jpg"><span>AVILÉS <b>TAEKWONDO</b><small>CENTRO DE TALENTOS</small></span></a>
+      <p>Soy Andrés Avilés.<br> Gracias por conocer mi escuela.</p>
+      <div class="footer-contact"><small>ESCRÍBEME POR WHATSAPP</small><a href="https://wa.me/526122008587" target="_blank" rel="noreferrer">612 200 8587 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"></path></svg></a></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Avilés Taekwondo · Centro de Talentos</span><span>DISCIPLINA. CONSTANCIA. RESPETO.</span><a href="#inicio">Volver arriba ↑</a></div>
+  </footer>
+</div>
 </body>
 </html>
+
+
+
